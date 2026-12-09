@@ -1,0 +1,51 @@
+Order Id,Order Date,Month,City,State,Product Category,Product Name,Quantity,Unit Price (₹),Discount (%),Sales Amount (₹),Discount Amount (₹),Net Sales (₹),Payment Method,Order Status,Sales Channel
+AMZ10001,2025-01-01,Jan-2025,Bengaluru,Karnataka,Electronics,Wireless Mouse,2,574,0,1148,0.0,1148.0,UPI,Delivered,Amazon App
+AMZ10002,2025-01-04,Jan-2025,Pune,Maharashtra,Books,Python Programming Book,1,550,5,550,27.5,522.5,Credit Card,Delivered,Amazon Website
+AMZ10003,2025-01-07,Jan-2025,Coimbatore,Tamil Nadu,Home & Kitchen,Non-stick Frying Pan,1,1324,10,1324,132.4,1191.6,Debit Card,Delivered,Amazon App
+AMZ10004,2025-01-10,Jan-2025,Chennai,Tamil Nadu,Electronics,USB-C Charger,2,949,15,1898,284.7,1613.3,Cash on Delivery,Shipped,Amazon Website
+AMZ10005,2025-01-13,Jan-2025,Mumbai,Maharashtra,Sports,Yoga Mat,1,774,20,774,154.8,619.2,Net Banking,Returned,Amazon App
+AMZ10006,2025-02-16,Feb-2025,Kolkata,West Bengal,Fashion,Backpack,1,1199,0,1199,0.0,1199.0,UPI,Delivered,Amazon Website
+AMZ10007,2025-02-19,Feb-2025,Kochi,Kerala,Home & Kitchen,Non-stick Frying Pan,1,1324,5,1324,66.2,1257.8,Credit Card,Delivered,Amazon App
+AMZ10008,2025-02-22,Feb-2025,Hyderabad,Telangana,Electronics,Bluetooth Headphones,1,1549,10,1549,154.9,1394.1,Debit Card,Delivered,Amazon Website
+AMZ10009,2025-02-25,Feb-2025,Delhi,Delhi,Beauty,Face Moisturizer,2,374,15,748,112.2,635.8,Cash on Delivery,Shipped,Amazon App
+AMZ10010,2025-02-01,Feb-2025,Jaipur,Rajasthan,Fashion,Backpack,1,1199,20,1199,239.8,959.2,Net Banking,Returned,Amazon Website
+AMZ10011,2025-03-04,Mar-2025,Bengaluru,Karnataka,Home & Kitchen,Stainless Steel Bottle,1,524,0,524,0.0,524.0,UPI,Delivered,Amazon App
+AMZ10012,2025-03-07,Mar-2025,Pune,Maharashtra,Electronics,Wireless Mouse,2,649,5,1298,64.9,1233.1,Credit Card,Delivered,Amazon Website
+AMZ10013,2025-03-10,Mar-2025,Coimbatore,Tamil Nadu,Beauty,Face Moisturizer,2,374,10,748,74.8,673.2,Debit Card,Delivered,Amazon App
+AMZ10014,2025-03-13,Mar-2025,Chennai,Tamil Nadu,Fashion,Cotton T-Shirt,2,699,15,1398,209.7,1188.3,Cash on Delivery,Shipped,Amazon Website
+AMZ10015,2025-03-16,Mar-2025,Mumbai,Maharashtra,Electronics,USB-C Charger,2,924,20,1848,369.6,1478.4,Net Banking,Returned,Amazon App
+AMZ10016,2025-04-19,Apr-2025,Kolkata,West Bengal,Electronics,Wireless Mouse,1,649,0,649,0.0,649.0,UPI,Delivered,Amazon Website
+AMZ10017,2025-04-22,Apr-2025,Kochi,Kerala,Books,Python Programming Book,1,525,5,525,26.25,498.75,Credit Card,Delivered,Amazon App
+AMZ10018,2025-04-25,Apr-2025,Hyderabad,Telangana,Home & Kitchen,Non-stick Frying Pan,1,1299,10,1299,129.9,1169.1,Debit Card,Delivered,Amazon Website
+AMZ10019,2025-04-01,Apr-2025,Delhi,Delhi,Electronics,USB-C Charger,2,924,15,1848,277.2,1570.8,Cash on Delivery,Shipped,Amazon App
+AMZ10020,2025-04-04,Apr-2025,Jaipur,Rajasthan,Sports,Yoga Mat,1,849,20,849,169.8,679.2,Net Banking,Returned,Amazon Website
+AMZ10021,2025-05-07,May-2025,Bengaluru,Karnataka,Fashion,Backpack,1,1174,0,1174,0.0,1174.0,UPI,Delivered,Amazon App
+AMZ10022,2025-05-10,May-2025,Pune,Maharashtra,Home & Kitchen,Non-stick Frying Pan,1,1299,5,1299,64.95,1234.05,Credit Card,Delivered,Amazon Website
+AMZ10023,2025-05-13,May-2025,Coimbatore,Tamil Nadu,Electronics,Bluetooth Headphones,2,1524,10,3048,304.8,2743.2,Debit Card,Delivered,Amazon App
+AMZ10024,2025-05-16,May-2025,Chennai,Tamil Nadu,Beauty,Face Moisturizer,2,449,15,898,134.7,763.3,Cash on Delivery,Shipped,Amazon Website
+AMZ10025,2025-05-19,May-2025,Mumbai,Maharashtra,Fashion,Backpack,1,1174,20,1174,234.8,939.2,Net Banking,Returned,Amazon App
+AMZ10026,2025-06-22,Jun-2025,Kolkata,West Bengal,Home & Kitchen,Stainless Steel Bottle,1,499,0,499,0.0,499.0,UPI,Delivered,Amazon Website
+AMZ10027,2025-06-25,Jun-2025,Kochi,Kerala,Electronics,Wireless Mouse,1,624,5,624,31.2,592.8,Credit Card,Delivered,Amazon App
+AMZ10028,2025-06-01,Jun-2025,Hyderabad,Telangana,Beauty,Face Moisturizer,2,449,10,898,89.8,808.2,Debit Card,Delivered,Amazon Website
+AMZ10029,2025-06-04,Jun-2025,Delhi,Delhi,Fashion,Cotton T-Shirt,2,674,15,1348,202.2,1145.8,Cash on Delivery,Shipped,Amazon App
+AMZ10030,2025-06-07,Jun-2025,Jaipur,Rajasthan,Electronics,USB-C Charger,2,899,20,1798,359.6,1438.4,Net Banking,Returned,Amazon Website
+AMZ10031,2025-07-10,Jul-2025,Bengaluru,Karnataka,Electronics,Wireless Mouse,1,624,0,624,0.0,624.0,UPI,Delivered,Amazon App
+AMZ10032,2025-07-13,Jul-2025,Pune,Maharashtra,Books,Python Programming Book,1,600,5,600,30.0,570.0,Credit Card,Delivered,Amazon Website
+AMZ10033,2025-07-16,Jul-2025,Coimbatore,Tamil Nadu,Home & Kitchen,Non-stick Frying Pan,1,1274,10,1274,127.4,1146.6,Debit Card,Delivered,Amazon App
+AMZ10034,2025-07-19,Jul-2025,Chennai,Tamil Nadu,Electronics,USB-C Charger,3,899,15,2697,404.55,2292.45,Cash on Delivery,Shipped,Amazon Website
+AMZ10035,2025-07-22,Jul-2025,Mumbai,Maharashtra,Sports,Yoga Mat,1,824,20,824,164.8,659.2,Net Banking,Returned,Amazon App
+AMZ10036,2025-08-25,Aug-2025,Kolkata,West Bengal,Fashion,Backpack,1,1249,0,1249,0.0,1249.0,UPI,Delivered,Amazon Website
+AMZ10037,2025-08-01,Aug-2025,Kochi,Kerala,Home & Kitchen,Non-stick Frying Pan,1,1274,5,1274,63.7,1210.3,Credit Card,Delivered,Amazon App
+AMZ10038,2025-08-04,Aug-2025,Hyderabad,Telangana,Electronics,Bluetooth Headphones,1,1499,10,1499,149.9,1349.1,Debit Card,Delivered,Amazon Website
+AMZ10039,2025-08-07,Aug-2025,Delhi,Delhi,Beauty,Face Moisturizer,2,424,15,848,127.2,720.8,Cash on Delivery,Shipped,Amazon App
+AMZ10040,2025-08-10,Aug-2025,Jaipur,Rajasthan,Fashion,Backpack,1,1249,20,1249,249.8,999.2,Net Banking,Returned,Amazon Website
+AMZ10041,2025-09-13,Sep-2025,Bengaluru,Karnataka,Home & Kitchen,Stainless Steel Bottle,1,474,0,474,0.0,474.0,UPI,Delivered,Amazon App
+AMZ10042,2025-09-16,Sep-2025,Pune,Maharashtra,Electronics,Wireless Mouse,1,599,5,599,29.95,569.05,Credit Card,Delivered,Amazon Website
+AMZ10043,2025-09-19,Sep-2025,Coimbatore,Tamil Nadu,Beauty,Face Moisturizer,2,424,10,848,84.8,763.2,Debit Card,Delivered,Amazon App
+AMZ10044,2025-09-22,Sep-2025,Chennai,Tamil Nadu,Fashion,Cotton T-Shirt,2,749,15,1498,224.7,1273.3,Cash on Delivery,Shipped,Amazon Website
+AMZ10045,2025-09-25,Sep-2025,Mumbai,Maharashtra,Electronics,USB-C Charger,3,874,20,2622,524.4,2097.6,Net Banking,Returned,Amazon App
+AMZ10046,2025-10-01,Oct-2025,Kolkata,West Bengal,Electronics,Wireless Mouse,1,599,0,599,0.0,599.0,UPI,Delivered,Amazon Website
+AMZ10047,2025-10-04,Oct-2025,Kochi,Kerala,Books,Python Programming Book,1,575,5,575,28.75,546.25,Credit Card,Delivered,Amazon App
+AMZ10048,2025-10-07,Oct-2025,Hyderabad,Telangana,Home & Kitchen,Non-stick Frying Pan,1,1349,10,1349,134.9,1214.1,Debit Card,Delivered,Amazon Website
+AMZ10049,2025-10-10,Oct-2025,Delhi,Delhi,Electronics,USB-C Charger,2,874,15,1748,262.2,1485.8,Cash on Delivery,Shipped,Amazon App
+AMZ10050,2025-10-13,Oct-2025,Jaipur,Rajasthan,Sports,Yoga Mat,1,799,20,799,159.8,639.2,Net Banking,Returned,Amazon Website
